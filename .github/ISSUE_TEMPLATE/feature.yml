@@ -1,0 +1,25 @@
+name: Feature / Task
+description: New feature, level, or content
+labels: [enhancement]
+body:
+  - type: textarea
+    id: spec
+    attributes:
+      label: Spec summary
+      description: Link the GDD section or summarize the design intent
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      placeholder: |
+        - [ ] Measurable criterion 1
+        - [ ] Measurable criterion 2
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Suggested agent role
+      options: [Gameplay Engineer, Game Designer, Art & Audio, Tools & Pipeline, QA & Polish]

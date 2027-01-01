@@ -1,0 +1,18 @@
+name: Art / Audio Asset
+description: New sprite, animation, sound, or music needed
+labels: [art]
+body:
+  - type: input
+    id: asset
+    attributes:
+      label: Asset name (snake_case)
+      placeholder: emperor_throw_windup
+    validations:
+      required: true
+  - type: textarea
+    id: spec
+    attributes:
+      label: Spec
+      description: Size, frames, style-guide reference, format
+    validations:
+      required: true

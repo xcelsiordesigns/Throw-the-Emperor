@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint-and-test:
+    name: Lint & Test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Placeholder: replace/extend once the game engine is chosen.
+      # Keep this job fast (< 5 min): docs/markdown lint + any headless tests.
+      - name: Check docs exist
+        run: |
+          test -f README.md
+          test -f AGENTS.md
+          test -f docs/WORKFLOW.md
+
+      # Example future steps (uncomment per engine):
+      # - Godot: run headless GUT/gdUnit tests with a pinned godot image/action
+      # - Unity: game-ci action for edit-mode tests + build
+      # - Web/TS: npm ci && npm run lint && npm test

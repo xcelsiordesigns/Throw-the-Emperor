@@ -1,0 +1,36 @@
+# --- Game engine noise ---
+[Dd]erivedData/
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]nsaved*/
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.apk
+*.aab
+*.unitypackage
+.idea/
+.vs/
+.vscode/
+*.iml
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Python / tooling ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Secrets ---
+.env
+*.key
+*.pem
+credentials.json

@@ -1,0 +1,34 @@
+name: Bug Report
+description: Something is broken
+labels: [bug]
+body:
+  - type: input
+    id: commit
+    attributes:
+      label: Commit / build
+      description: Exact commit hash or build where this was seen
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Launch level X
+        2. Throw emperor at ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options: [blocker, major, minor, polish]
+    validations:
+      required: true
