@@ -34,3 +34,4 @@ venv/
 *.key
 *.pem
 credentials.json
+.ssh/
